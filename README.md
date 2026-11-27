@@ -127,33 +127,6 @@ A multiplier design based on **Vedic multiplication architecture**, implemented 
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Harshagrawal-crlt&show_icons=true&hide_border=false&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshagrawal-crlt&layout=compact&hide_border=false&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&border_color=30363d" alt="Language distribution"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Harshagrawal-crlt&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=2563EB&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&border=30363D" alt="GitHub streak"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Harshagrawal-crlt&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="GitHub trophies"/>
-
-</div>
-
-<sub>Trophies are generated live from your GitHub activity and will fill in as you contribute.</sub>
-
----
-
 ## 📚 Currently Learning
 
 - 🔸 **SystemVerilog** for design and verification
