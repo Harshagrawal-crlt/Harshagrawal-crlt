@@ -137,13 +137,7 @@ A multiplier design based on **Vedic multiplication architecture**, implemented 
 
 ---
 
-## 💬 Quote of the Moment
 
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random developer quote"/>
-
-</div>
 
 ---
 
